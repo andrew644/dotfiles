@@ -6,10 +6,10 @@
 chsh -s $(which zsh)
 
 #install typescript language-server
-sudo npm install -g @vtsls/language-server
+#sudo npm install -g @vtsls/language-server
 
 #link config
-ln -sf ~/dotfiles/zsh/.zshrc ~/.zshrc
+ln -sf ~/dotfiles/zsh/zshrc ~/.zshrc
 
 mkdir -p ~/.config/kitty
 ln -sf ~/dotfiles/kitty/kitty.conf ~/.config/kitty/kitty.conf
